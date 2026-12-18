@@ -1,0 +1,37 @@
+{
+    "image2": {
+        "data": "hwQQABAAAAAAAADAzAwAAAAAAKyqzAAAAMDM/K/LDAAAzMz8z7oMAMD/qsz/uswMwPyvyv+6uwvA/K/MzLqsu8D6rKysu8xqzKq6u2y2zGrMqsq6Zru7xsyq/2+7q7rLzMz/vLvKugzAqv+6u8vLAACsqrqquwwAAMCqzKqqAAAAAMzMzAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Asteroide"
+    },
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIBIREREAAAAAABARAQAAIBKBEREAAAAAABgRIQIAAAAQESEiAgAQEREiEREAEBERIRIREREAEBERIhERAAAAABARISICAAAAABgRIQIAACASgRERAAAAAAAAEBEBAAAAIBIREREAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Ship1"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAAAADAzAwAAAAAAKyqzAAAAMDM/K/LDAAAzMz8z7oMAMD/qsz/uswMwPyvyv+6uwvA/K/MzLqsu8D6rKysu8xqzKq6u2y2zGrMqsq6Zru7xsyq/2+7q7rLzMz/vLvKugzAqv+6u8vLAACsqrqquwwAAMCqzKqqAAAAAMzMzAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Asteroid"
+    },
+    "image4": {
+        "data": "hwQUABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8P//AA8AAAAAAAAAr6qq//oAAAAAAADwqrurqvoAAAAAAADwqru6q6oP8A8AAAAAr6qqqqoPrw8AAAAA8P//qqr6qg8AAAAAAADwz8yszP8AAAAAAAC/y8yszKoPAAAAAADwz8yqqv8AAAAAAAC/y8yszKoPAAAAAADwz8yszP8AAAAA8P//qqr6qg8AAAAAr6qqqqoPrw8AAADwqru6q6oP8A8AAADwqrurqvoAAAAAAAAAr6qq//oAAAAAAAAA8P//AA8AAAAAAAAAAAAAAAAAAAAAAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Ship2"
+    },
+    "image5": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBERAQAAAAAVFVVRQAAAABAREQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Laser"
+    },
+    "image6": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBVAQAAAAAAEREAAAAAABARIgAAACJCREQiIgUiETQzMxQRVQAiQkREIiIFAAAAEBEiAAAAAAAAEREAAAAAAAAQVQEAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Laser2"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
