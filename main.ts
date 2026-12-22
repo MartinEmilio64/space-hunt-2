@@ -11,11 +11,12 @@ controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
     music.play(music.melodyPlayable(music.pewPew), music.PlaybackMode.UntilDone)
 })
 sprites.onOverlap(SpriteKind.Asteroid, SpriteKind.Player, function (sprite, otherSprite) {
-    sprites.destroy(sprite)
+    sprites.destroy(sprite, effects.fire, 500)
     info.changeLifeBy(-1)
+    scene.cameraShake(4, 500)
 })
 sprites.onOverlap(SpriteKind.Projectile, SpriteKind.Enemy, function (sprite, otherSprite) {
-    sprites.destroy(otherSprite)
+    sprites.destroy(otherSprite, effects.fire, 500)
     info.changeScoreBy(10)
 })
 let Asteroid: Sprite = null
@@ -23,6 +24,11 @@ let Ship2: Sprite = null
 let projectile: Sprite = null
 let projectile2: Sprite = null
 let Ship1: Sprite = null
+game.splash("The history is continue now!")
+game.splash("Welcome to Space Hunt 2!")
+game.splash("You can use the \"a\" or \"b\" button for destroy the ememys")
+game.splash("Warning⚠️: Watch out for the asteroids, there are many of them.")
+game.splash("Let's go!")
 effects.starField.startScreenEffect()
 Ship1 = sprites.create(assets.image`Ship1`, SpriteKind.Player)
 controller.moveSprite(Ship1, 200, 200)
